@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Timeline 2020 to 2026: from prompt tricks to a standalone installable skill format">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0b1018"/><stop offset="100%" stop-color="#101828"/>
+    </linearGradient>
+    <linearGradient id="rail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/><stop offset="35%" stop-color="#38bdf8"/>
+      <stop offset="65%" stop-color="#a855f7"/><stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+    <filter id="tg" x="-30%" y="-300%" width="160%" height="700%"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <rect width="1200" height="300" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="20" fill="none" stroke="#243044"/>
+  <rect x="70" y="148" width="1060" height="4" rx="2" fill="url(#rail)" opacity=".85"/>
+  <rect x="70" y="148" width="1060" height="4" rx="2" fill="url(#rail)" filter="url(#tg)" opacity=".6"/>
+
+  <text x="70" y="52" font-family="ui-monospace,Menlo,monospace" font-size="13" letter-spacing="4" fill="#7dd3fc">THE ARC OF AGENT SKILLS</text>
+  <text x="70" y="88" font-family="ui-sans-serif,system-ui,sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">From prompt tricks, to tool protocols, to a portable SKILL.md that installs into any agent</text>
+
+  <g font-family="ui-monospace,Menlo,monospace" text-anchor="middle">
+    <!-- nodes -->
+    <g>
+      <circle cx="130" cy="150" r="11" fill="#0b1018" stroke="#22d3ee" stroke-width="3"/>
+      <text x="130" y="118" font-size="19" font-weight="700" fill="#22d3ee">2020</text>
+      <text x="130" y="196" font-size="12" fill="#94a3b8">prompting</text>
+      <text x="130" y="214" font-size="12" fill="#94a3b8">era begins</text>
+    </g>
+    <g>
+      <circle cx="330" cy="150" r="11" fill="#0b1018" stroke="#38bdf8" stroke-width="3"/>
+      <text x="330" y="118" font-size="19" font-weight="700" fill="#38bdf8">2022</text>
+      <text x="330" y="196" font-size="12" fill="#94a3b8">chat assistants</text>
+      <text x="330" y="214" font-size="12" fill="#94a3b8">+ agent frameworks</text>
+    </g>
+    <g>
+      <circle cx="530" cy="150" r="11" fill="#0b1018" stroke="#60a5fa" stroke-width="3"/>
+      <text x="530" y="118" font-size="19" font-weight="700" fill="#60a5fa">2023</text>
+      <text x="530" y="196" font-size="12" fill="#94a3b8">coding agents</text>
+      <text x="530" y="214" font-size="12" fill="#94a3b8">go mainstream</text>
+    </g>
+    <g>
+      <circle cx="730" cy="150" r="11" fill="#0b1018" stroke="#818cf8" stroke-width="3"/>
+      <text x="730" y="118" font-size="19" font-weight="700" fill="#818cf8">2024</text>
+      <text x="730" y="196" font-size="12" fill="#94a3b8">MCP: one protocol</text>
+      <text x="730" y="214" font-size="12" fill="#94a3b8">for tools &amp; data</text>
+    </g>
+    <g>
+      <circle cx="930" cy="150" r="11" fill="#0b1018" stroke="#c084fc" stroke-width="3"/>
+      <text x="930" y="118" font-size="19" font-weight="700" fill="#c084fc">2025</text>
+      <text x="930" y="196" font-size="12" fill="#94a3b8">SKILL.md ships;</text>
+      <text x="930" y="214" font-size="12" fill="#94a3b8">becomes open standard</text>
+    </g>
+    <g>
+      <circle cx="1110" cy="150" r="13" fill="#f472b6" opacity=".95">
+        <animate attributeName="r" values="11;15;11" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="1110" y="114" font-size="19" font-weight="700" fill="#f472b6">2026</text>
+      <text x="1110" y="196" font-size="12" fill="#f9a8d4">62k+ skills</text>
+      <text x="1110" y="214" font-size="12" fill="#f9a8d4">this mirror</text>
+    </g>
+  </g>
+  <text x="70" y="270" font-family="ui-monospace,Menlo,monospace" font-size="12" fill="#64748b">2020 ─────────────────────────── Jan 2020 → Dec 2026 ─────────────────────────── 2026</text>
+</svg>

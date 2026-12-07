@@ -5,6 +5,9 @@
 - **Clean files (no findings):** 60,095
 - **Total findings:** 4,119
 
+
+> **See also:** [../docs/AI-ATLAS.md](../docs/AI-ATLAS.md) — a scan of all 63,294 skill bodies enumerating the 165 agents, frameworks, protocols, models and platforms they reference, with mention counts.
+
 ## Findings by severity
 
 | Severity | Findings | Files affected |

@@ -1,0 +1,2207 @@
+{
+  "generated_at": 1796658563,
+  "corpus": {
+    "skill_md_on_disk": 63294,
+    "skill_md_qoder": 43554,
+    "skill_md_skills_sh": 19740,
+    "cataloged_total": 62104,
+    "cataloged_skills_sh": 18550,
+    "cataloged_qoder": 43554,
+    "supporting_files": 108494,
+    "bytes_total": 584725926,
+    "package_files_qoder": 117941,
+    "installs_skills_sh": 121795030,
+    "installs_qoder": 1008595,
+    "owners_skills_sh": 1824,
+    "repos_skills_sh": 2220,
+    "authors_qoder": 8029
+  },
+  "coverage": {
+    "skills_sh_repos_processed": 2306,
+    "skills_sh_repos_failed": 50,
+    "skills_sh_repos_failed_retryable": 0,
+    "skills_sh_repos_failed_permanent": 50,
+    "skills_sh_unresolved_skills": 1547,
+    "skills_sh_site_failed": 1,
+    "skills_sh_site_failed_retryable": 0,
+    "skills_sh_site_failed_permanent": 1,
+    "qoder_indexed": 43554,
+    "qoder_extracted": 43554,
+    "qoder_failed": 0,
+    "qoder_failed_retryable": 0,
+    "qoder_failed_permanent": 0
+  },
+  "qoder_categories": [
+    [
+      "Productivity",
+      6240
+    ],
+    [
+      "Content Creation",
+      4078
+    ],
+    [
+      "Marketing & Sales",
+      3773
+    ],
+    [
+      "Agent Evolution",
+      3747
+    ],
+    [
+      "Knowledge",
+      3583
+    ],
+    [
+      "Design",
+      3507
+    ],
+    [
+      "Other",
+      3057
+    ],
+    [
+      "Database & Analytics",
+      3016
+    ],
+    [
+      "Legal",
+      2784
+    ],
+    [
+      "Developer Tools",
+      1903
+    ],
+    [
+      "Finance",
+      1541
+    ],
+    [
+      "Coding",
+      1247
+    ],
+    [
+      "Security & Testing",
+      1124
+    ],
+    [
+      "Product Management",
+      1080
+    ],
+    [
+      "E-commerce & Retail",
+      948
+    ],
+    [
+      "HR & Recruiting",
+      787
+    ],
+    [
+      "DevOps",
+      692
+    ],
+    [
+      "Code Review",
+      225
+    ],
+    [
+      "Workflow",
+      222
+    ]
+  ],
+  "top_owners_skills_sh": [
+    [
+      "anthropics",
+      404
+    ],
+    [
+      "reason-machines",
+      364
+    ],
+    [
+      "affaan-m",
+      319
+    ],
+    [
+      "github",
+      295
+    ],
+    [
+      "sickn33",
+      248
+    ],
+    [
+      "mindrally",
+      240
+    ],
+    [
+      "ruvnet",
+      239
+    ],
+    [
+      "samber",
+      227
+    ],
+    [
+      "alirezarezvani",
+      227
+    ],
+    [
+      "google",
+      216
+    ],
+    [
+      "nvidia",
+      212
+    ],
+    [
+      "wshobson",
+      185
+    ],
+    [
+      "forcedotcom",
+      177
+    ],
+    [
+      "kostja94",
+      172
+    ],
+    [
+      "nexu-io",
+      164
+    ],
+    [
+      "mengto",
+      164
+    ],
+    [
+      "k-dense-ai",
+      163
+    ],
+    [
+      "nexscope-ai",
+      152
+    ],
+    [
+      "dylantarre",
+      144
+    ],
+    [
+      "aws",
+      141
+    ],
+    [
+      "aaron-he-zhu",
+      136
+    ],
+    [
+      "claude-office-skills",
+      134
+    ],
+    [
+      "nomadamas",
+      133
+    ],
+    [
+      "davila7",
+      113
+    ],
+    [
+      "dotnet",
+      112
+    ],
+    [
+      "owl-listener",
+      111
+    ],
+    [
+      "mbfinotti",
+      108
+    ],
+    [
+      "scenario-labs",
+      106
+    ],
+    [
+      "social-media-skills",
+      106
+    ],
+    [
+      "apidojo-io",
+      103
+    ]
+  ],
+  "top_repos_skills_sh": [
+    [
+      "affaan-m/ecc",
+      319
+    ],
+    [
+      "github/awesome-copilot",
+      293
+    ],
+    [
+      "sickn33/agentic-awesome-skills",
+      248
+    ],
+    [
+      "mindrally/skills",
+      240
+    ],
+    [
+      "ruvnet/ruflo",
+      239
+    ],
+    [
+      "alirezarezvani/claude-skills",
+      227
+    ],
+    [
+      "nvidia/skills",
+      207
+    ],
+    [
+      "google/skills",
+      187
+    ],
+    [
+      "wshobson/agents",
+      185
+    ],
+    [
+      "forcedotcom/sf-skills",
+      177
+    ],
+    [
+      "kostja94/marketing-skills",
+      172
+    ],
+    [
+      "anthropics/knowledge-work-plugins",
+      168
+    ],
+    [
+      "nexu-io/open-design",
+      164
+    ],
+    [
+      "mengto/skills",
+      164
+    ],
+    [
+      "k-dense-ai/scientific-agent-skills",
+      163
+    ],
+    [
+      "reason-machines/trending-skills",
+      155
+    ],
+    [
+      "dylantarre/animation-principles",
+      144
+    ],
+    [
+      "aws/agent-toolkit-for-aws",
+      141
+    ],
+    [
+      "claude-office-skills/skills",
+      134
+    ],
+    [
+      "nomadamas/k-skill",
+      133
+    ],
+    [
+      "aaron-he-zhu/aaron-marketing-skills",
+      120
+    ],
+    [
+      "anthropics/claude-for-legal",
+      117
+    ],
+    [
+      "davila7/claude-code-templates",
+      113
+    ],
+    [
+      "dotnet/skills",
+      112
+    ],
+    [
+      "owl-listener/designer-skills",
+      111
+    ],
+    [
+      "scenario-labs/skills",
+      106
+    ],
+    [
+      "social-media-skills/skills",
+      106
+    ],
+    [
+      "yaklang/hack-skills",
+      103
+    ],
+    [
+      "nexscope-ai/ecommerce-skills",
+      100
+    ],
+    [
+      "apidojo-io/apidojo-skills",
+      100
+    ]
+  ],
+  "top_authors_qoder": [
+    [
+      "-",
+      8390
+    ],
+    [
+      "majiayu000",
+      7314
+    ],
+    [
+      "diegosouzapw",
+      3204
+    ],
+    [
+      "aiskillstore",
+      562
+    ],
+    [
+      "boisenoise",
+      431
+    ],
+    [
+      "Dicklesworthstone",
+      387
+    ],
+    [
+      "ivangdavila",
+      373
+    ],
+    [
+      "AmnadTaowsoam",
+      285
+    ],
+    [
+      "gptomics",
+      260
+    ],
+    [
+      "1kalin",
+      220
+    ],
+    [
+      "casemark",
+      220
+    ],
+    [
+      "duclm1x1",
+      216
+    ],
+    [
+      "lev-os",
+      213
+    ],
+    [
+      "a5c-ai",
+      199
+    ],
+    [
+      "Alibaba Cloud",
+      165
+    ],
+    [
+      "levnikolaevich",
+      161
+    ],
+    [
+      "ChatAndBuild",
+      146
+    ],
+    [
+      "aRustyDev",
+      128
+    ],
+    [
+      "smyx-sunjinhui",
+      125
+    ],
+    [
+      "CaseMark",
+      124
+    ],
+    [
+      "sickn33",
+      98
+    ],
+    [
+      "laurigates",
+      97
+    ],
+    [
+      "ArabelaTso",
+      95
+    ],
+    [
+      "jackspace",
+      82
+    ],
+    [
+      "dykyi-roman",
+      81
+    ],
+    [
+      "tomevault-io",
+      79
+    ],
+    [
+      "benchflow-ai",
+      76
+    ],
+    [
+      "TuYv",
+      75
+    ],
+    [
+      "JoAiHQ",
+      70
+    ],
+    [
+      "dawiddutoit",
+      67
+    ]
+  ],
+  "official_repos": [
+    [
+      "github/awesome-copilot",
+      196
+    ],
+    [
+      "googleworkspace/cli",
+      95
+    ],
+    [
+      "aws/agent-toolkit-for-aws",
+      93
+    ],
+    [
+      "anthropics/knowledge-work-plugins",
+      34
+    ],
+    [
+      "firecrawl/skills",
+      32
+    ],
+    [
+      "expo/skills",
+      27
+    ],
+    [
+      "flutter/agent-plugins",
+      25
+    ],
+    [
+      "cloudflare/skills",
+      22
+    ],
+    [
+      "clerk/skills",
+      21
+    ],
+    [
+      "shopify/shopify-ai-toolkit",
+      21
+    ],
+    [
+      "anthropics/claude-plugins-official",
+      20
+    ],
+    [
+      "anthropics/skills",
+      18
+    ],
+    [
+      "firebase/agent-skills",
+      17
+    ],
+    [
+      "google-labs-code/stitch-skills",
+      17
+    ],
+    [
+      "firecrawl/firecrawl-workflows",
+      16
+    ],
+    [
+      "openai/skills",
+      16
+    ],
+    [
+      "remotion-dev/skills",
+      12
+    ],
+    [
+      "wordpress/agent-skills",
+      12
+    ],
+    [
+      "firecrawl/cli",
+      11
+    ],
+    [
+      "elevenlabs/skills",
+      11
+    ],
+    [
+      "prisma/skills",
+      10
+    ],
+    [
+      "getsentry/skills",
+      10
+    ],
+    [
+      "clickhouse/agent-skills",
+      10
+    ],
+    [
+      "parallel-web/parallel-agent-skills",
+      10
+    ],
+    [
+      "neondatabase/agent-skills",
+      9
+    ],
+    [
+      "callstackincubator/agent-skills",
+      8
+    ],
+    [
+      "better-auth/skills",
+      7
+    ],
+    [
+      "vercel-labs/json-render",
+      7
+    ],
+    [
+      "vercel-labs/agent-skills",
+      6
+    ],
+    [
+      "microsoft/azure-skills",
+      5
+    ],
+    [
+      "resend/resend-skills",
+      5
+    ],
+    [
+      "hashicorp/agent-skills",
+      5
+    ],
+    [
+      "mongodb/agent-skills",
+      5
+    ],
+    [
+      "sanity-io/agent-toolkit",
+      4
+    ],
+    [
+      "vercel/next.js",
+      4
+    ],
+    [
+      "apify/agent-skills",
+      4
+    ],
+    [
+      "medusajs/medusa-agent-skills",
+      4
+    ],
+    [
+      "stripe/ai",
+      3
+    ],
+    [
+      "mcp-use/mcp-use",
+      3
+    ],
+    [
+      "stripe/link-cli",
+      3
+    ],
+    [
+      "upstash/context7",
+      3
+    ],
+    [
+      "figma/mcp-server-guide",
+      3
+    ],
+    [
+      "langchain-ai/langsmith-skills",
+      3
+    ],
+    [
+      "microsoft/playwright-cli",
+      2
+    ],
+    [
+      "mastra-ai/skills",
+      2
+    ],
+    [
+      "browser-use/browser-use",
+      2
+    ],
+    [
+      "vercel/ai",
+      2
+    ],
+    [
+      "tavily-ai/skills",
+      2
+    ],
+    [
+      "google-gemini/gemini-skills",
+      2
+    ],
+    [
+      "upstash/skills",
+      2
+    ],
+    [
+      "apollographql/skills",
+      2
+    ],
+    [
+      "coderabbitai/skills",
+      2
+    ],
+    [
+      "sveltejs/ai-tools",
+      2
+    ],
+    [
+      "planetscale/database-skills",
+      2
+    ],
+    [
+      "supabase/agent-skills",
+      1
+    ],
+    [
+      "cloudflare/security-audit-skill",
+      1
+    ],
+    [
+      "vercel/turborepo",
+      1
+    ],
+    [
+      "github/gh-stack",
+      1
+    ],
+    [
+      "langfuse/skills",
+      1
+    ],
+    [
+      "vercel/ai-elements",
+      1
+    ],
+    [
+      "nuxt/ui",
+      1
+    ],
+    [
+      "vercel/components.build",
+      1
+    ],
+    [
+      "firecrawl/anydoc",
+      1
+    ],
+    [
+      "supabase/server",
+      1
+    ],
+    [
+      "vercel-labs/agent-desktop",
+      1
+    ],
+    [
+      "rivet-dev/skills",
+      1
+    ],
+    [
+      "getsentry/sentry-for-ai",
+      1
+    ],
+    [
+      "resend/react-email",
+      1
+    ],
+    [
+      "google-gemini/gemini-cli",
+      1
+    ],
+    [
+      "cloudflare/vinext",
+      1
+    ],
+    [
+      "railwayapp/railway-skills",
+      1
+    ],
+    [
+      "makenotion/skills",
+      1
+    ],
+    [
+      "datadog-labs/agent-skills",
+      1
+    ],
+    [
+      "resend/email-best-practices",
+      1
+    ],
+    [
+      "vercel/eve",
+      1
+    ],
+    [
+      "vercel/vercel",
+      1
+    ],
+    [
+      "vercel-labs/openreview",
+      1
+    ],
+    [
+      "better-auth/better-icons",
+      1
+    ],
+    [
+      "dagster-io/skills",
+      1
+    ],
+    [
+      "langchain-ai/langchain-skills",
+      1
+    ],
+    [
+      "vercel-labs/portless",
+      1
+    ],
+    [
+      "auth0/agent-skills",
+      1
+    ],
+    [
+      "browserbase/skills",
+      1
+    ],
+    [
+      "browser-use/video-use",
+      1
+    ],
+    [
+      "vercel/chat",
+      1
+    ],
+    [
+      "vercel/workflow",
+      1
+    ],
+    [
+      "axiomhq/skills",
+      1
+    ],
+    [
+      "temporalio/skill-temporal-developer",
+      1
+    ],
+    [
+      "launchdarkly/ai-tooling",
+      1
+    ],
+    [
+      "brave/brave-search-skills",
+      1
+    ],
+    [
+      "redis/agent-skills",
+      1
+    ],
+    [
+      "langchain-ai/deepagents",
+      1
+    ]
+  ],
+  "official_skill_count": 907,
+  "top_skills_skills_sh": [
+    {
+      "installs": 431132,
+      "source": "mattpocock/skills",
+      "skill": "setup-ts-deep-modules"
+    },
+    {
+      "installs": 429568,
+      "source": "prisma/skills",
+      "skill": "prisma-database-setup"
+    },
+    {
+      "installs": 428451,
+      "source": "prisma/skills",
+      "skill": "prisma-cli"
+    },
+    {
+      "installs": 425209,
+      "source": "juliusbrussee/caveman",
+      "skill": "caveman-help"
+    },
+    {
+      "installs": 422497,
+      "source": "prime-skills/runcomfy-agent-skills",
+      "skill": "kling-3-0"
+    },
+    {
+      "installs": 421377,
+      "source": "prisma/skills",
+      "skill": "prisma-postgres"
+    },
+    {
+      "installs": 421301,
+      "source": "larksuite/cli",
+      "skill": "lark-okr"
+    },
+    {
+      "installs": 419462,
+      "source": "uizze.sh",
+      "skill": "ios-design"
+    },
+    {
+      "installs": 416021,
+      "source": "prisma/skills",
+      "skill": "prisma-postgres-setup"
+    },
+    {
+      "installs": 415935,
+      "source": "prisma/skills",
+      "skill": "prisma-driver-adapter-implementation"
+    },
+    {
+      "installs": 415726,
+      "source": "prisma/skills",
+      "skill": "prisma-upgrade-v7"
+    },
+    {
+      "installs": 412535,
+      "source": "pbakaus/impeccable",
+      "skill": "impeccable"
+    },
+    {
+      "installs": 410856,
+      "source": "prisma/skills",
+      "skill": "prisma-compute"
+    },
+    {
+      "installs": 410844,
+      "source": "prime-skills/runcomfy-agent-skills",
+      "skill": "codex-pet"
+    },
+    {
+      "installs": 409301,
+      "source": "prisma/skills",
+      "skill": "prisma-mongodb-upgrade"
+    },
+    {
+      "installs": 402902,
+      "source": "larksuite/cli",
+      "skill": "lark-markdown"
+    },
+    {
+      "installs": 392448,
+      "source": "prime-skills/runcomfy-agent-skills",
+      "skill": "ai-image-generation"
+    },
+    {
+      "installs": 392293,
+      "source": "prime-skills/runcomfy-agent-skills",
+      "skill": "ai-video-generation"
+    },
+    {
+      "installs": 389431,
+      "source": "prime-skills/runcomfy-agent-skills",
+      "skill": "runcomfy-cli"
+    },
+    {
+      "installs": 389229,
+      "source": "prime-skills/runcomfy-agent-skills",
+      "skill": "ai-avatar-video"
+    },
+    {
+      "installs": 389090,
+      "source": "prime-skills/runcomfy-agent-skills",
+      "skill": "face-swap"
+    },
+    {
+      "installs": 387443,
+      "source": "prime-skills/runcomfy-agent-skills",
+      "skill": "video-inpainting"
+    },
+    {
+      "installs": 386970,
+      "source": "prime-skills/runcomfy-agent-skills",
+      "skill": "image-inpainting"
+    },
+    {
+      "installs": 386696,
+      "source": "prime-skills/runcomfy-agent-skills",
+      "skill": "controlnet-pose"
+    },
+    {
+      "installs": 386688,
+      "source": "prime-skills/runcomfy-agent-skills",
+      "skill": "lipsync"
+    }
+  ],
+  "top_skills_qoder": [
+    {
+      "installs": 37520,
+      "name": "deep-research",
+      "author": "Jose-Luis-Nunez",
+      "category": "Knowledge"
+    },
+    {
+      "installs": 27093,
+      "name": "drafter-diagram",
+      "author": "yofine",
+      "category": "Design"
+    },
+    {
+      "installs": 23074,
+      "name": "analytics-data-analysis",
+      "author": "Mindrally",
+      "category": "Other"
+    },
+    {
+      "installs": 22452,
+      "name": "ui-designer",
+      "author": "daymade",
+      "category": "Other"
+    },
+    {
+      "installs": 22213,
+      "name": "quickbi-smartq-chat",
+      "author": "Alibaba Cloud (Quick BI)",
+      "category": "Database & Analytics"
+    },
+    {
+      "installs": 22174,
+      "name": "frontend-design",
+      "author": "pcaro90",
+      "category": "Design"
+    },
+    {
+      "installs": 17066,
+      "name": "content-research-writer",
+      "author": "ComposioHQ",
+      "category": "Knowledge"
+    },
+    {
+      "installs": 15374,
+      "name": "market-research-reports",
+      "author": "K-Dense-AI",
+      "category": "Knowledge"
+    },
+    {
+      "installs": 13761,
+      "name": "notion-infographic",
+      "author": "lexburner (daofeng)",
+      "category": "Design"
+    },
+    {
+      "installs": 12920,
+      "name": "excel-analysis",
+      "author": "davila7",
+      "category": "Other"
+    },
+    {
+      "installs": 10606,
+      "name": "image-enhancer",
+      "author": "ComposioHQ",
+      "category": "Design"
+    },
+    {
+      "installs": 10277,
+      "name": "copywriting",
+      "author": "AbsolutelySkilled",
+      "category": "Marketing & Sales"
+    },
+    {
+      "installs": 10087,
+      "name": "baoyu-slide-deck",
+      "author": "TuYv",
+      "category": "Content Creation"
+    },
+    {
+      "installs": 9772,
+      "name": "documents",
+      "author": "danielmiessler",
+      "category": "Other"
+    },
+    {
+      "installs": 9441,
+      "name": "create-plan",
+      "author": "traikker",
+      "category": "Product Management"
+    },
+    {
+      "installs": 9291,
+      "name": "image",
+      "author": "coreyhaines31",
+      "category": "Other"
+    },
+    {
+      "installs": 9119,
+      "name": "weekly-report-writer",
+      "author": "cafe3310",
+      "category": "Content Creation"
+    },
+    {
+      "installs": 9068,
+      "name": "pdf-extractor",
+      "author": "guia-matthieu",
+      "category": "Other"
+    },
+    {
+      "installs": 7797,
+      "name": "tailored-resume-generator",
+      "author": "ComposioHQ",
+      "category": "HR & Recruiting"
+    },
+    {
+      "installs": 7342,
+      "name": "responsive-design",
+      "author": "wshobson",
+      "category": "Design"
+    },
+    {
+      "installs": 6827,
+      "name": "video-generation",
+      "author": "bytedance",
+      "category": "Other"
+    },
+    {
+      "installs": 6800,
+      "name": "baoyu-article-illustrator",
+      "author": "TuYv",
+      "category": "Design"
+    },
+    {
+      "installs": 6582,
+      "name": "cloudflare-deploy",
+      "author": "davila7",
+      "category": "DevOps"
+    },
+    {
+      "installs": 6384,
+      "name": "theme-factory",
+      "author": "Composio",
+      "category": "Design"
+    },
+    {
+      "installs": 6226,
+      "name": "natural-writing",
+      "author": "creatorrr",
+      "category": "Other"
+    }
+  ],
+  "forensics": {
+    "scanned_files": 63305,
+    "total_bytes": 595316401,
+    "with_frontmatter": 63239,
+    "findings_total": 4119,
+    "findings_by_severity": {
+      "medium": 899,
+      "critical": 606,
+      "low": 1794,
+      "high": 820
+    },
+    "files_by_worst_severity": {
+      "medium": 801,
+      "critical": 596,
+      "high": 725,
+      "low": 1088
+    },
+    "findings_by_rule": {
+      "R014": 1472,
+      "R006": 722,
+      "R001": 562,
+      "R016": 288,
+      "S007": 223,
+      "R011": 212,
+      "R008": 140,
+      "R015": 118,
+      "R005": 79,
+      "S005": 66,
+      "S001": 66,
+      "R009": 59,
+      "R004": 36,
+      "S003": 33,
+      "R013": 11,
+      "S004": 10,
+      "R007": 9,
+      "R003": 5,
+      "R010": 4,
+      "R002": 3,
+      "S002": 1
+    },
+    "clean_files": 60095,
+    "duplicate_clusters": 2857,
+    "duplicate_files": 6935,
+    "cross_source_duplicate_clusters": 564,
+    "top_sources": {
+      "skills/skills-sh/ruvnet": 641,
+      "skills/skills-sh/anthropics": 431,
+      "skills/skills-sh/reason-machines": 364,
+      "skills/skills-sh/affaan-m": 319,
+      "skills/skills-sh/github": 295,
+      "skills/skills-sh/sickn33": 260,
+      "skills/skills-sh/mindrally": 240,
+      "skills/skills-sh/alirezarezvani": 228,
+      "skills/skills-sh/samber": 227,
+      "skills/skills-sh/google": 216,
+      "skills/skills-sh/nvidia": 212,
+      "skills/skills-sh/wshobson": 185,
+      "skills/skills-sh/forcedotcom": 177,
+      "skills/skills-sh/kostja94": 172,
+      "skills/skills-sh/mengto": 164,
+      "skills/skills-sh/nexu-io": 164,
+      "skills/skills-sh/k-dense-ai": 163,
+      "skills/skills-sh/nexscope-ai": 152,
+      "skills/skills-sh/dylantarre": 144,
+      "skills/skills-sh/aws": 141,
+      "skills/skills-sh/aaron-he-zhu": 136,
+      "skills/skills-sh/claude-office-skills": 134,
+      "skills/skills-sh/nomadamas": 133,
+      "skills/skills-sh/davila7": 123,
+      "skills/skills-sh/dotnet": 112
+    }
+  },
+  "scan": {
+    "files_scanned": 63294,
+    "mentions": [
+      {
+        "group": "domain",
+        "label": "Design / UI",
+        "skills": 16469,
+        "pct": 26.0
+      },
+      {
+        "group": "platform",
+        "label": "GitHub",
+        "skills": 15537,
+        "pct": 24.5
+      },
+      {
+        "group": "domain",
+        "label": "Testing / QA",
+        "skills": 13343,
+        "pct": 21.1
+      },
+      {
+        "group": "model",
+        "label": "Claude",
+        "skills": 12816,
+        "pct": 20.2
+      },
+      {
+        "group": "domain",
+        "label": "Security / AppSec",
+        "skills": 12189,
+        "pct": 19.3
+      },
+      {
+        "group": "framework",
+        "label": "OpenClaw",
+        "skills": 8700,
+        "pct": 13.7
+      },
+      {
+        "group": "protocol",
+        "label": "MCP",
+        "skills": 7499,
+        "pct": 11.8
+      },
+      {
+        "group": "protocol",
+        "label": "SKILL.md standard",
+        "skills": 7233,
+        "pct": 11.4
+      },
+      {
+        "group": "domain",
+        "label": "Backend",
+        "skills": 5684,
+        "pct": 9.0
+      },
+      {
+        "group": "domain",
+        "label": "Video",
+        "skills": 5649,
+        "pct": 8.9
+      },
+      {
+        "group": "domain",
+        "label": "Marketing",
+        "skills": 4384,
+        "pct": 6.9
+      },
+      {
+        "group": "agent",
+        "label": "Claude Code",
+        "skills": 4118,
+        "pct": 6.5
+      },
+      {
+        "group": "domain",
+        "label": "Translation",
+        "skills": 4053,
+        "pct": 6.4
+      },
+      {
+        "group": "domain",
+        "label": "Frontend",
+        "skills": 3914,
+        "pct": 6.2
+      },
+      {
+        "group": "domain",
+        "label": "Mobile / iOS / Android",
+        "skills": 3855,
+        "pct": 6.1
+      },
+      {
+        "group": "domain",
+        "label": "Accessibility",
+        "skills": 3706,
+        "pct": 5.9
+      },
+      {
+        "group": "domain",
+        "label": "Audio / Speech",
+        "skills": 3275,
+        "pct": 5.2
+      },
+      {
+        "group": "agent",
+        "label": "Cursor",
+        "skills": 2922,
+        "pct": 4.6
+      },
+      {
+        "group": "model",
+        "label": "OpenAI",
+        "skills": 2811,
+        "pct": 4.4
+      },
+      {
+        "group": "domain",
+        "label": "Legal",
+        "skills": 2805,
+        "pct": 4.4
+      },
+      {
+        "group": "platform",
+        "label": "Docker",
+        "skills": 2716,
+        "pct": 4.3
+      },
+      {
+        "group": "agent",
+        "label": "OpenAI Codex",
+        "skills": 2562,
+        "pct": 4.0
+      },
+      {
+        "group": "platform",
+        "label": "PostgreSQL",
+        "skills": 2410,
+        "pct": 3.8
+      },
+      {
+        "group": "model",
+        "label": "Anthropic",
+        "skills": 2219,
+        "pct": 3.5
+      },
+      {
+        "group": "model",
+        "label": "Gemini",
+        "skills": 2208,
+        "pct": 3.5
+      },
+      {
+        "group": "domain",
+        "label": "Observability",
+        "skills": 2091,
+        "pct": 3.3
+      },
+      {
+        "group": "domain",
+        "label": "SEO",
+        "skills": 2058,
+        "pct": 3.3
+      },
+      {
+        "group": "domain",
+        "label": "Education",
+        "skills": 2045,
+        "pct": 3.2
+      },
+      {
+        "group": "platform",
+        "label": "AWS",
+        "skills": 1998,
+        "pct": 3.2
+      },
+      {
+        "group": "protocol",
+        "label": "AGENTS.md",
+        "skills": 1792,
+        "pct": 2.8
+      },
+      {
+        "group": "platform",
+        "label": "Slack",
+        "skills": 1744,
+        "pct": 2.8
+      },
+      {
+        "group": "framework",
+        "label": "Clawdbot",
+        "skills": 1455,
+        "pct": 2.3
+      },
+      {
+        "group": "domain",
+        "label": "DevOps",
+        "skills": 1417,
+        "pct": 2.2
+      },
+      {
+        "group": "domain",
+        "label": "Finance / Trading",
+        "skills": 1383,
+        "pct": 2.2
+      },
+      {
+        "group": "platform",
+        "label": "Redis",
+        "skills": 1329,
+        "pct": 2.1
+      },
+      {
+        "group": "protocol",
+        "label": "RAG",
+        "skills": 1269,
+        "pct": 2.0
+      },
+      {
+        "group": "platform",
+        "label": "Microsoft Azure",
+        "skills": 1256,
+        "pct": 2.0
+      },
+      {
+        "group": "platform",
+        "label": "Vercel",
+        "skills": 1230,
+        "pct": 1.9
+      },
+      {
+        "group": "platform",
+        "label": "Kubernetes",
+        "skills": 1213,
+        "pct": 1.9
+      },
+      {
+        "group": "domain",
+        "label": "Image generation",
+        "skills": 1209,
+        "pct": 1.9
+      },
+      {
+        "group": "agent",
+        "label": "GitHub Copilot",
+        "skills": 1085,
+        "pct": 1.7
+      },
+      {
+        "group": "model",
+        "label": "GPT-4",
+        "skills": 1081,
+        "pct": 1.7
+      },
+      {
+        "group": "platform",
+        "label": "Stripe",
+        "skills": 1013,
+        "pct": 1.6
+      },
+      {
+        "group": "domain",
+        "label": "Data analysis",
+        "skills": 807,
+        "pct": 1.3
+      },
+      {
+        "group": "domain",
+        "label": "Healthcare / Clinical",
+        "skills": 801,
+        "pct": 1.3
+      },
+      {
+        "group": "platform",
+        "label": "Cloudflare",
+        "skills": 752,
+        "pct": 1.2
+      },
+      {
+        "group": "platform",
+        "label": "Terraform",
+        "skills": 728,
+        "pct": 1.2
+      },
+      {
+        "group": "platform",
+        "label": "Figma",
+        "skills": 699,
+        "pct": 1.1
+      },
+      {
+        "group": "domain",
+        "label": "OCR",
+        "skills": 683,
+        "pct": 1.1
+      },
+      {
+        "group": "platform",
+        "label": "MongoDB",
+        "skills": 626,
+        "pct": 1.0
+      },
+      {
+        "group": "domain",
+        "label": "Fine-tuning",
+        "skills": 606,
+        "pct": 1.0
+      },
+      {
+        "group": "platform",
+        "label": "Shopify",
+        "skills": 590,
+        "pct": 0.9
+      },
+      {
+        "group": "platform",
+        "label": "Google Workspace",
+        "skills": 580,
+        "pct": 0.9
+      },
+      {
+        "group": "agent",
+        "label": "OpenCode",
+        "skills": 572,
+        "pct": 0.9
+      },
+      {
+        "group": "domain",
+        "label": "Data engineering",
+        "skills": 542,
+        "pct": 0.9
+      },
+      {
+        "group": "platform",
+        "label": "Salesforce",
+        "skills": 538,
+        "pct": 0.9
+      },
+      {
+        "group": "model",
+        "label": "NVIDIA",
+        "skills": 536,
+        "pct": 0.8
+      },
+      {
+        "group": "platform",
+        "label": "Supabase",
+        "skills": 526,
+        "pct": 0.8
+      },
+      {
+        "group": "model",
+        "label": "Qwen",
+        "skills": 498,
+        "pct": 0.8
+      },
+      {
+        "group": "framework",
+        "label": "LangChain",
+        "skills": 486,
+        "pct": 0.8
+      },
+      {
+        "group": "platform",
+        "label": "Google Cloud",
+        "skills": 486,
+        "pct": 0.8
+      },
+      {
+        "group": "platform",
+        "label": "Jira",
+        "skills": 479,
+        "pct": 0.8
+      },
+      {
+        "group": "protocol",
+        "label": "Prompt engineering",
+        "skills": 447,
+        "pct": 0.7
+      },
+      {
+        "group": "model",
+        "label": "Ollama",
+        "skills": 434,
+        "pct": 0.7
+      },
+      {
+        "group": "model",
+        "label": "Perplexity",
+        "skills": 431,
+        "pct": 0.7
+      },
+      {
+        "group": "model",
+        "label": "DeepSeek",
+        "skills": 426,
+        "pct": 0.7
+      },
+      {
+        "group": "model",
+        "label": "GPT-5",
+        "skills": 418,
+        "pct": 0.7
+      },
+      {
+        "group": "model",
+        "label": "OpenRouter",
+        "skills": 373,
+        "pct": 0.6
+      },
+      {
+        "group": "model",
+        "label": "Llama",
+        "skills": 370,
+        "pct": 0.6
+      },
+      {
+        "group": "model",
+        "label": "Grok",
+        "skills": 330,
+        "pct": 0.5
+      },
+      {
+        "group": "agent",
+        "label": "Windsurf",
+        "skills": 315,
+        "pct": 0.5
+      },
+      {
+        "group": "platform",
+        "label": "HubSpot",
+        "skills": 302,
+        "pct": 0.5
+      },
+      {
+        "group": "domain",
+        "label": "Blockchain / Web3",
+        "skills": 302,
+        "pct": 0.5
+      },
+      {
+        "group": "platform",
+        "label": "Snowflake",
+        "skills": 285,
+        "pct": 0.5
+      },
+      {
+        "group": "domain",
+        "label": "IoT",
+        "skills": 281,
+        "pct": 0.4
+      },
+      {
+        "group": "agent",
+        "label": "Gemini CLI",
+        "skills": 275,
+        "pct": 0.4
+      },
+      {
+        "group": "model",
+        "label": "Kimi",
+        "skills": 268,
+        "pct": 0.4
+      },
+      {
+        "group": "platform",
+        "label": "Firebase",
+        "skills": 264,
+        "pct": 0.4
+      },
+      {
+        "group": "framework",
+        "label": "n8n",
+        "skills": 235,
+        "pct": 0.4
+      },
+      {
+        "group": "framework",
+        "label": "LangGraph",
+        "skills": 233,
+        "pct": 0.4
+      },
+      {
+        "group": "domain",
+        "label": "Penetration testing",
+        "skills": 232,
+        "pct": 0.4
+      },
+      {
+        "group": "model",
+        "label": "Mistral",
+        "skills": 213,
+        "pct": 0.3
+      },
+      {
+        "group": "model",
+        "label": "vLLM",
+        "skills": 199,
+        "pct": 0.3
+      },
+      {
+        "group": "platform",
+        "label": "Chroma",
+        "skills": 193,
+        "pct": 0.3
+      },
+      {
+        "group": "model",
+        "label": "Hugging Face",
+        "skills": 192,
+        "pct": 0.3
+      },
+      {
+        "group": "model",
+        "label": "Bedrock",
+        "skills": 191,
+        "pct": 0.3
+      },
+      {
+        "group": "model",
+        "label": "GLM / Zhipu",
+        "skills": 189,
+        "pct": 0.3
+      },
+      {
+        "group": "platform",
+        "label": "Linear",
+        "skills": 189,
+        "pct": 0.3
+      },
+      {
+        "group": "protocol",
+        "label": "A2A",
+        "skills": 182,
+        "pct": 0.3
+      },
+      {
+        "group": "platform",
+        "label": "Notion",
+        "skills": 182,
+        "pct": 0.3
+      },
+      {
+        "group": "model",
+        "label": "Vertex AI",
+        "skills": 160,
+        "pct": 0.3
+      },
+      {
+        "group": "platform",
+        "label": "Qdrant",
+        "skills": 160,
+        "pct": 0.3
+      },
+      {
+        "group": "model",
+        "label": "Databricks",
+        "skills": 158,
+        "pct": 0.2
+      },
+      {
+        "group": "framework",
+        "label": "Zapier",
+        "skills": 147,
+        "pct": 0.2
+      },
+      {
+        "group": "platform",
+        "label": "Atlassian",
+        "skills": 143,
+        "pct": 0.2
+      },
+      {
+        "group": "platform",
+        "label": "Pinecone",
+        "skills": 142,
+        "pct": 0.2
+      },
+      {
+        "group": "domain",
+        "label": "Robotics",
+        "skills": 135,
+        "pct": 0.2
+      },
+      {
+        "group": "framework",
+        "label": "CrewAI",
+        "skills": 134,
+        "pct": 0.2
+      },
+      {
+        "group": "platform",
+        "label": "pgvector",
+        "skills": 126,
+        "pct": 0.2
+      },
+      {
+        "group": "framework",
+        "label": "LlamaIndex",
+        "skills": 122,
+        "pct": 0.2
+      },
+      {
+        "group": "framework",
+        "label": "Moltbot",
+        "skills": 118,
+        "pct": 0.2
+      },
+      {
+        "group": "model",
+        "label": "Cohere",
+        "skills": 114,
+        "pct": 0.2
+      },
+      {
+        "group": "model",
+        "label": "Groq",
+        "skills": 113,
+        "pct": 0.2
+      },
+      {
+        "group": "platform",
+        "label": "Airtable",
+        "skills": 113,
+        "pct": 0.2
+      },
+      {
+        "group": "agent",
+        "label": "Claude Agent SDK",
+        "skills": 111,
+        "pct": 0.2
+      },
+      {
+        "group": "domain",
+        "label": "Game development",
+        "skills": 111,
+        "pct": 0.2
+      },
+      {
+        "group": "model",
+        "label": "Doubao",
+        "skills": 109,
+        "pct": 0.2
+      },
+      {
+        "group": "agent",
+        "label": "Kiro",
+        "skills": 105,
+        "pct": 0.2
+      },
+      {
+        "group": "agent",
+        "label": "Cline",
+        "skills": 99,
+        "pct": 0.2
+      },
+      {
+        "group": "platform",
+        "label": "Twilio",
+        "skills": 98,
+        "pct": 0.2
+      },
+      {
+        "group": "agent",
+        "label": "Qoder",
+        "skills": 90,
+        "pct": 0.1
+      },
+      {
+        "group": "model",
+        "label": "Azure OpenAI",
+        "skills": 87,
+        "pct": 0.1
+      },
+      {
+        "group": "framework",
+        "label": "Agentforce",
+        "skills": 86,
+        "pct": 0.1
+      },
+      {
+        "group": "framework",
+        "label": "ServiceNow",
+        "skills": 78,
+        "pct": 0.1
+      },
+      {
+        "group": "platform",
+        "label": "Weaviate",
+        "skills": 78,
+        "pct": 0.1
+      },
+      {
+        "group": "agent",
+        "label": "Aider",
+        "skills": 76,
+        "pct": 0.1
+      },
+      {
+        "group": "framework",
+        "label": "AutoGen",
+        "skills": 71,
+        "pct": 0.1
+      },
+      {
+        "group": "model",
+        "label": "DeepMind",
+        "skills": 71,
+        "pct": 0.1
+      },
+      {
+        "group": "model",
+        "label": "SageMaker",
+        "skills": 64,
+        "pct": 0.1
+      },
+      {
+        "group": "agent",
+        "label": "Zed",
+        "skills": 62,
+        "pct": 0.1
+      },
+      {
+        "group": "agent",
+        "label": "Trae",
+        "skills": 58,
+        "pct": 0.1
+      },
+      {
+        "group": "agent",
+        "label": "Goose",
+        "skills": 54,
+        "pct": 0.1
+      },
+      {
+        "group": "platform",
+        "label": "FAISS",
+        "skills": 53,
+        "pct": 0.1
+      },
+      {
+        "group": "agent",
+        "label": "Lovable",
+        "skills": 51,
+        "pct": 0.1
+      },
+      {
+        "group": "model",
+        "label": "LM Studio",
+        "skills": 48,
+        "pct": 0.1
+      },
+      {
+        "group": "agent",
+        "label": "Factory Droid",
+        "skills": 43,
+        "pct": 0.1
+      },
+      {
+        "group": "agent",
+        "label": "CodeBuddy",
+        "skills": 43,
+        "pct": 0.1
+      },
+      {
+        "group": "model",
+        "label": "MiniMax",
+        "skills": 43,
+        "pct": 0.1
+      },
+      {
+        "group": "framework",
+        "label": "Mastra",
+        "skills": 42,
+        "pct": 0.1
+      },
+      {
+        "group": "agent",
+        "label": "Devin",
+        "skills": 41,
+        "pct": 0.1
+      },
+      {
+        "group": "platform",
+        "label": "Milvus",
+        "skills": 41,
+        "pct": 0.1
+      },
+      {
+        "group": "agent",
+        "label": "Qwen Code",
+        "skills": 38,
+        "pct": 0.1
+      },
+      {
+        "group": "framework",
+        "label": "Semantic Kernel",
+        "skills": 38,
+        "pct": 0.1
+      },
+      {
+        "group": "agent",
+        "label": "Replit Agent",
+        "skills": 37,
+        "pct": 0.1
+      },
+      {
+        "group": "framework",
+        "label": "Pydantic AI",
+        "skills": 27,
+        "pct": 0.0
+      },
+      {
+        "group": "framework",
+        "label": "Dify",
+        "skills": 25,
+        "pct": 0.0
+      },
+      {
+        "group": "framework",
+        "label": "Coze",
+        "skills": 25,
+        "pct": 0.0
+      },
+      {
+        "group": "platform",
+        "label": "Neon",
+        "skills": 25,
+        "pct": 0.0
+      },
+      {
+        "group": "framework",
+        "label": "AutoGPT",
+        "skills": 23,
+        "pct": 0.0
+      },
+      {
+        "group": "framework",
+        "label": "Power Automate",
+        "skills": 23,
+        "pct": 0.0
+      },
+      {
+        "group": "agent",
+        "label": "Roo Code",
+        "skills": 20,
+        "pct": 0.0
+      },
+      {
+        "group": "framework",
+        "label": "Letta / MemGPT",
+        "skills": 20,
+        "pct": 0.0
+      },
+      {
+        "group": "agent",
+        "label": "Antigravity",
+        "skills": 19,
+        "pct": 0.0
+      },
+      {
+        "group": "model",
+        "label": "Replicate",
+        "skills": 18,
+        "pct": 0.0
+      },
+      {
+        "group": "agent",
+        "label": "OpenHands",
+        "skills": 17,
+        "pct": 0.0
+      },
+      {
+        "group": "agent",
+        "label": "Zcode",
+        "skills": 16,
+        "pct": 0.0
+      },
+      {
+        "group": "agent",
+        "label": "v0",
+        "skills": 13,
+        "pct": 0.0
+      },
+      {
+        "group": "agent",
+        "label": "Nous Research",
+        "skills": 11,
+        "pct": 0.0
+      },
+      {
+        "group": "framework",
+        "label": "Botpress",
+        "skills": 11,
+        "pct": 0.0
+      },
+      {
+        "group": "agent",
+        "label": "Warp",
+        "skills": 9,
+        "pct": 0.0
+      },
+      {
+        "group": "framework",
+        "label": "Agno",
+        "skills": 9,
+        "pct": 0.0
+      },
+      {
+        "group": "framework",
+        "label": "Copilot Studio",
+        "skills": 9,
+        "pct": 0.0
+      },
+      {
+        "group": "model",
+        "label": "Together AI",
+        "skills": 9,
+        "pct": 0.0
+      },
+      {
+        "group": "agent",
+        "label": "Bolt.new",
+        "skills": 8,
+        "pct": 0.0
+      },
+      {
+        "group": "model",
+        "label": "ERNIE / Baidu",
+        "skills": 8,
+        "pct": 0.0
+      },
+      {
+        "group": "agent",
+        "label": "SWE-agent",
+        "skills": 7,
+        "pct": 0.0
+      },
+      {
+        "group": "agent",
+        "label": "Kilo Code",
+        "skills": 6,
+        "pct": 0.0
+      },
+      {
+        "group": "agent",
+        "label": "Amazon Q",
+        "skills": 6,
+        "pct": 0.0
+      },
+      {
+        "group": "framework",
+        "label": "MetaGPT",
+        "skills": 6,
+        "pct": 0.0
+      },
+      {
+        "group": "framework",
+        "label": "Flowise",
+        "skills": 6,
+        "pct": 0.0
+      },
+      {
+        "group": "agent",
+        "label": "Augment Code",
+        "skills": 3,
+        "pct": 0.0
+      },
+      {
+        "group": "framework",
+        "label": "Voiceflow",
+        "skills": 2,
+        "pct": 0.0
+      },
+      {
+        "group": "model",
+        "label": "watsonx",
+        "skills": 2,
+        "pct": 0.0
+      },
+      {
+        "group": "agent",
+        "label": "Tabnine",
+        "skills": 1,
+        "pct": 0.0
+      },
+      {
+        "group": "framework",
+        "label": "BabyAGI",
+        "skills": 1,
+        "pct": 0.0
+      },
+      {
+        "group": "framework",
+        "label": "Retool",
+        "skills": 0,
+        "pct": 0.0
+      },
+      {
+        "group": "model",
+        "label": "Fireworks",
+        "skills": 0,
+        "pct": 0.0
+      }
+    ]
+  }
+}
