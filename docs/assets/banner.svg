@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="The Open Agent Skills Ecosystem — 62,104 skills for 75+ agents, 2020-2026">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090d"/><stop offset="55%" stop-color="#0d1220"/><stop offset="100%" stop-color="#120b1e"/>
+    </linearGradient>
+    <linearGradient id="aurora1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity=".55"/><stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="aurora2" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity=".5"/><stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="aurora3" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity=".4"/><stop offset="100%" stop-color="#f472b6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="text" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5eead4"/>
+      <stop offset="30%" stop-color="#38bdf8"/>
+      <stop offset="60%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+      <animate attributeName="x1" values="-1;0;-1" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;1;0" dur="12s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="82%" stop-color="#f472b6"/>
+      <stop offset="100%" stop-color="#f472b6" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="9" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="320" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="22" fill="url(#grid)"/>
+  <ellipse cx="1060" cy="20" rx="420" ry="230" fill="url(#aurora2)"/>
+  <ellipse cx="120" cy="300" rx="460" ry="240" fill="url(#aurora1)"/>
+  <ellipse cx="640" cy="360" rx="520" ry="180" fill="url(#aurora3)"/>
+
+  <!-- orbit rings -->
+  <g fill="none" stroke="#ffffff" stroke-opacity=".07">
+    <ellipse cx="1010" cy="150" rx="250" ry="86" stroke-dasharray="3 7"/>
+    <ellipse cx="1010" cy="150" rx="180" ry="152" stroke-dasharray="3 7"/>
+  </g>
+  <g filter="url(#glow)">
+    <circle cx="1235" cy="150" r="4.5" fill="#22d3ee">
+      <animateTransform attributeName="transform" type="rotate" from="0 1010 150" to="360 1010 150" dur="18s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1185" cy="150" r="3.5" fill="#a855f7">
+      <animateTransform attributeName="transform" type="rotate" from="360 1010 150" to="0 1010 150" dur="13s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1010" cy="298" r="3.5" fill="#f472b6">
+      <animateTransform attributeName="transform" type="rotate" from="120 1010 150" to="480 1010 150" dur="22s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- eyebrow -->
+  <text x="64" y="74" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="15" letter-spacing="5.5" fill="#7dd3fc">OPEN · MIRRORED · MACHINE-READABLE</text>
+
+  <!-- title -->
+  <text x="60" y="150" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="62" font-weight="800" letter-spacing="-2.2" fill="url(#text)">THE OPEN AGENT SKILLS</text>
+  <text x="60" y="220" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="62" font-weight="800" letter-spacing="-2.2" fill="url(#text)">ECOSYSTEM</text>
+
+  <rect x="60" y="243" width="620" height="3" rx="1.5" fill="url(#rule)"/>
+
+  <text x="60" y="283" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="17" fill="#c7d2fe" fill-opacity=".92">
+    62,104 skills · 75+ agents · 2020 → 2026 · 122.8M installs
+  </text>
+
+  <!-- right-hand stat stack -->
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" text-anchor="end">
+    <text x="1140" y="262" font-size="13" letter-spacing="2" fill="#94a3b8">62,104 SKILL.md PACKAGES</text>
+    <text x="1140" y="284" font-size="13" letter-spacing="2" fill="#94a3b8">9,853 AUTHORS · 2 CORPORA · 63,294 ON DISK</text>
+  </g>
+</svg>
